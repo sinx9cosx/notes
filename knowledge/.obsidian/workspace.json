@@ -232,12 +232,13 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "26b9f7764f3750de",
+  "active": "09a55d47487b481d",
   "lastOpenFiles": [
+    "atomic-spectra/01-电子的角动量耦合.md",
+    "molecular-electronic-transitions/05-跃迁矩积分选择定则.md",
     "atomic-spectra/03Q-单电子系统的简并.md",
     "atomic-spectra/02-罗素–桑德斯耦合（LS耦合）.md",
     "script/07-由组态推电子态的对称性.md",
-    "molecular-electronic-transitions/05-跃迁矩积分选择定则.md",
     "physchem-2/9-溶液的基本性质/4.2-活度与活度因子.md",
     "physchem-2/12-化学平衡/12.1-化学平衡.md",
     "physchem-2/9-溶液的基本性质/4.5-活度与混合广度性质.md",
@@ -263,7 +264,6 @@
     "physchem-2/11-表面与胶体/11.1-界面与比表面积.md",
     "molecular-electronic-transitions/06-振动耦合强度借用.md",
     "Molecular-Symmetry/07-消失积分判据.md",
-    "atomic-spectra/01-电子的角动量耦合.md",
     "physchem-1/量子力学.md",
     "atomic-spectra",
     "molecular-electronic-transitions/04-Fermi黄金规则.md",
