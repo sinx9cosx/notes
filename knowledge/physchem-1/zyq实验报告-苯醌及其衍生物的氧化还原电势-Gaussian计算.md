@@ -4,7 +4,7 @@ tags:
   - 统计力学
   - 热力学
   - Gaussian
-  - 实验
+  - 化学实验
 Category:
   - 作业
 ---

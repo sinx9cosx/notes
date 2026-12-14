@@ -1,7 +1,7 @@
 ---
 tags:
   - 计算化学
-  - research
+  - 科研课题
 Category:
   - 笔记
 ---

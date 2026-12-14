@@ -1,8 +1,8 @@
 ---
 tags:
-  - computer
+  - 工具使用
   - 计算化学
-  - research
+  - 科研课题
 Category:
   - 笔记
 ---

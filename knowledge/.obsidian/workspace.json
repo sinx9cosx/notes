@@ -4,49 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "65a6c74f42473c3f",
+        "id": "1713b3af34fe9a62",
         "type": "tabs",
         "children": [
           {
-            "id": "f3117353df875246",
+            "id": "09a55d47487b481d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "sci_research/TBR和TBRs分子对称性.md",
+                "file": "molecular-electronic-transitions/05-跃迁矩积分选择定则.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "TBR和TBRs分子对称性"
-            }
-          },
-          {
-            "id": "a49a5c4f1178d08a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "sci_research/TBR/TBR-二氯甲烷.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "TBR-二氯甲烷"
-            }
-          },
-          {
-            "id": "a410cc4c3e0e72b4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "instrument/Multiwfn/Multiwfn手册第一章.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Multiwfn手册第一章"
+              "title": "05-跃迁矩积分选择定则"
             }
           }
         ]
@@ -83,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:量子化学",
+                "query": "tag:电子光谱",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -124,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Molecular-Symmetry/06-振动分析.md",
+                "file": "sci-research/report/课设汇报-2.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -143,9 +115,9 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Molecular-Symmetry/03-特征标.md",
+                "file": "sci-research/report/课设汇报-2.md",
                 "linksCollapsed": false,
-                "unlinkedCollapsed": true
+                "unlinkedCollapsed": false
               },
               "icon": "links-going-out",
               "title": "出链"
@@ -186,7 +158,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "sci_research/TBR和TBRs分子对称性.md",
+                "file": "molecular-electronic-transitions/05-跃迁矩积分选择定则.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -201,7 +173,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "TOEFL/填词/TPO2/生物-睡觉.md"
+                "file": "molecular-electronic-transitions/05-跃迁矩积分选择定则.md"
               },
               "icon": "lucide-info",
               "title": "笔记属性"
@@ -222,18 +194,31 @@
             "type": "leaf",
             "state": {
               "type": "claudian-view",
-              "state": {},
+              "state": {
+                "tabWorkspace": {
+                  "version": 1,
+                  "openTabs": [
+                    {
+                      "tabId": "tab-1795438819248-vgjwzob",
+                      "conversationId": "conv-1797251618517-gooo0vsu9"
+                    }
+                  ],
+                  "activeTabId": "tab-1795438819248-vgjwzob",
+                  "expandedTitleTabIds": [
+                    "tab-1795438819248-vgjwzob"
+                  ]
+                }
+              },
               "icon": "bot",
               "title": "Claudian"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 7
       }
     ],
     "direction": "horizontal",
-    "width": 440.5,
-    "collapsed": true
+    "width": 439.6666259765625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -247,55 +232,55 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "f3117353df875246",
+  "active": "26b9f7764f3750de",
   "lastOpenFiles": [
-    "sci_research/NTO分析.md",
-    "sci_research/TBRs/TBRs-二氯甲烷.md",
-    "sci_research/TBRs暗态筛选.md",
-    "instrument/Multiwfn/Multiwfn手册第一章.md",
-    "sci_research/TBR/TBR-二氯甲烷.md",
-    "sci_research/TBR/TBR-s9光谱.md",
-    "sci_research/TBR和TBRs分子对称性.md",
-    "sci_research/发光机制研究大纲/振动分析研究大纲.md",
-    "Molecular-Symmetry/06-振动分析.md",
-    "molecular-vibration/03-简正振动数.md",
-    "instrument/MOMAP/MOMAP 荧光光谱与速率：完整流程与结果解读.md",
-    "sci_research/TBR/TBR-s9.md",
-    "sci_research/TBR/Emission Spectra of TBR.md",
-    "sci_research/TBR/s0与激发态s1的对比.md",
-    "sci_research/发光机制研究大纲/理论学习清单.md",
-    "sci_research/发光机制研究大纲/对称性研究大纲.md",
-    "sci_research/发光机制研究大纲/暗态的研究大纲.md",
-    "instrument/Multiwfn/Multiwfn手册5.2-5.5.md",
-    "instrument/Multiwfn/Multiwfn手册2.1-2.5.md",
-    "instrument/Multiwfn/Multiwfn命令行操作完整教程.md",
-    "molecular-electronic-transitions/06-跃迁矩积分选择定则.md",
-    "TOEFL/模拟面试/题目/个人-购物习惯.md",
-    "听力错题.md",
-    "听力错题.md.tmp.24548.fc0e5d6a6ffb",
-    "听力错题.md.tmp.24548.482430df777c",
-    "听力错题.md.tmp.24548.fb456f6bf7e9",
-    "听力错题.md.tmp.24548.477ab7919593",
-    "TOEFL/模拟面试/题目/个人-个人成长.md",
-    "TOEFL/模拟面试/题目/个人-户外运动.md",
-    "molecular-vibration/01-简正模式.md",
-    "molecular-electronic-transitions",
-    "97-消失积分判据.md~RF232f1c5f.TMP",
-    "TOEFL/素材卡/口语素材卡18-个人成长.md.tmp.35628.a1ea34325c58",
-    "TOEFL/素材卡/口语素材卡18-个人成长.md.tmp.35628.199af3c386f3",
-    "TOEFL/素材卡/口语素材卡18-个人成长.md.tmp.35628.e7980c1a524c",
-    "physchem-2/image/attachment/锥形交叉示意图.png",
-    "physchem-2/image/attachment/谐振子相干态演化.gif",
-    "physchem-2/image/attachment/谐振子本征态.png",
-    "physchem-2/image/attachment/谐振子压缩态演化.gif",
-    "physchem-2/image/attachment/经典一维无限深势阱.gif",
-    "physchem-2/image/attachment/范德华力.png",
-    "physchem-2/image/attachment/经典谐振子.gif",
-    "physchem-2/image/attachment/相律推导2.png",
-    "physchem-2/image/attachment/线型分子势能面.jpg",
-    "physchem-2/image/attachment/相律推导.png",
-    "physchem-2/image/attachment",
-    "sci_research/聚集诱导发光文献阅读/HPS的AIE机理解释.canvas",
+    "atomic-spectra/03Q-单电子系统的简并.md",
+    "atomic-spectra/02-罗素–桑德斯耦合（LS耦合）.md",
+    "script/07-由组态推电子态的对称性.md",
+    "molecular-electronic-transitions/05-跃迁矩积分选择定则.md",
+    "physchem-2/9-溶液的基本性质/4.2-活度与活度因子.md",
+    "physchem-2/12-化学平衡/12.1-化学平衡.md",
+    "physchem-2/9-溶液的基本性质/4.5-活度与混合广度性质.md",
+    "physchem-2/9-溶液的基本性质/4.4-实际溶液的化学势.md",
+    "physchem-2/10-溶液与多相混合物/10.8-固态两相图.md",
+    "physchem-2/10-溶液与多相混合物/10.7-低共熔系统的液固相图.md",
+    "physchem-2/11-表面与胶体/11.6-溶液表面吸附.md",
+    "physchem-2/image/12/12-极小值G.png",
+    "physchem-2/image/12",
+    "physchem-2/image/新建文件夹",
+    "physchem-2/11-表面与胶体/11.10-溶胶的稳定性.md",
+    "physchem-2/12-化学平衡",
+    "physchem-2/image/11/11-溶胶势能.png",
+    "physchem-2/11-表面与胶体/11.9-胶体的电学性质和胶团结构.md",
+    "physchem-2/11-表面与胶体/11.8-分散系统.md",
+    "physchem-2/image/11/11-stern.png",
+    "physchem-2/image/11/11-溶胶制备.png",
+    "physchem-2/11-表面与胶体/11.7-表面活性剂.md",
+    "physchem-2/image/11/11-cmc.jpg",
+    "physchem-2/11-表面与胶体/11.5-固体表面吸附.md",
+    "physchem-2/11-表面与胶体/11.4-固液界面-杨氏方程.md",
+    "physchem-2/11-表面与胶体/11.3-弯曲表面现象.md",
+    "physchem-2/11-表面与胶体/11.1-界面与比表面积.md",
+    "molecular-electronic-transitions/06-振动耦合强度借用.md",
+    "Molecular-Symmetry/07-消失积分判据.md",
+    "atomic-spectra/01-电子的角动量耦合.md",
+    "physchem-1/量子力学.md",
+    "atomic-spectra",
+    "molecular-electronic-transitions/04-Fermi黄金规则.md",
+    "molecular-electronic-transitions/03-偶极强度与吸收系数的关系.md",
+    "molecular-electronic-transitions/02-激发态的平均寿命.md",
+    "01-电子角动量耦合.md~RF7ad2b02.TMP",
+    "script",
+    "106-由组态推电子态的对称性.md~RF47c2197b.TMP",
+    "106-由组态推电子态的对称性.md~RF47c15800.TMP",
+    "physchem-2/image/11/11-gamma-c.jpg",
+    "physchem-2/image/11/11-铺展.jpg",
+    "physchem-2/image/11/11-浸湿.jpg",
+    "physchem-2/image/11/11-沾湿.jpg",
+    "physchem-2/image/11/11-接触角.jpg",
+    "physchem-2/image/11",
+    "physchem-2/image/10",
+    "sci-research/聚集诱导发光文献阅读/HPS的AIE机理解释.canvas",
     "学习工作流.canvas",
     "未命名 1.canvas",
     "instrument/MOMAP/MOMAP光谱+速率.canvas",

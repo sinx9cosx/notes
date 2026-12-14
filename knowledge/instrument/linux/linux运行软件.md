@@ -1,8 +1,8 @@
 ---
 tags:
   - 计算化学
-  - computer
-  - research
+  - 工具使用
+  - 科研课题
 Category:
 ---
 

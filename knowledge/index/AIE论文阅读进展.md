@@ -1,6 +1,6 @@
 ---
 tags:
-  - research
+  - 科研课题
   - 计算化学
 Category:
   - 总结

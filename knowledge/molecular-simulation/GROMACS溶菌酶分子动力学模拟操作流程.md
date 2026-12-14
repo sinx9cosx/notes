@@ -1,7 +1,6 @@
 ---
 tags:
   - 分子模拟
-  - GROMACS
   - 计算化学
 Category:
   - 笔记

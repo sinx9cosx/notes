@@ -1,5 +1,5 @@
 {
-  "interfaceFontFamily": "思源黑体",
+  "interfaceFontFamily": "思源宋体 CN",
   "cssTheme": "Primary",
   "baseFontSize": 20,
   "nativeMenus": false,
@@ -8,7 +8,10 @@
   "enabledCssSnippets": [
     "canvas-colors",
     "canvas-force",
-    "page-break"
+    "page-break",
+    "center-fig"
   ],
-  "showRibbon": true
+  "showRibbon": true,
+  "textFontFamily": "思源宋体 CN",
+  "monospaceFontFamily": "思源宋体 CN"
 }

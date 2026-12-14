@@ -8,10 +8,10 @@
   "collapse-color-groups": false,
   "colorGroups": [
     {
-      "query": "research",
+      "query": "科研课题",
       "color": {
         "a": 1,
-        "rgb": 11130321
+        "rgb": 16110054
       }
     },
     {
@@ -19,13 +19,6 @@
       "color": {
         "a": 1,
         "rgb": 10211288
-      }
-    },
-    {
-      "query": "English",
-      "color": {
-        "a": 1,
-        "rgb": 15780280
       }
     }
   ],
@@ -39,6 +32,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.27268599173600394,
+  "scale": 0.3823010968769919,
   "close": true
 }

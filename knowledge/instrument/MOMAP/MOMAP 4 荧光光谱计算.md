@@ -2,7 +2,8 @@
 tags:
   - 后处理
   - 计算化学
-  - research
+  - 科研课题
+  - 工具使用
 Category:
   - 讲义
 ---
