@@ -214,7 +214,7 @@
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
@@ -232,7 +232,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "09a55d47487b481d",
+  "active": "70f0588fa4efa4e8",
   "lastOpenFiles": [
     "atomic-spectra/01-电子的角动量耦合.md",
     "molecular-electronic-transitions/05-跃迁矩积分选择定则.md",
