@@ -215,7 +215,7 @@
                   "openTabs": [
                     {
                       "tabId": "tab-1795438819248-vgjwzob",
-                      "conversationId": "conv-1797251618517-gooo0vsu9"
+                      "conversationId": "conv-1797311430237-8m8lu4ty9"
                     }
                   ],
                   "activeTabId": "tab-1795438819248-vgjwzob",
@@ -229,7 +229,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 7
       }
     ],
     "direction": "horizontal",
@@ -247,7 +247,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "938e1676a6ab8827",
+  "active": "26b9f7764f3750de",
   "lastOpenFiles": [
     "atomic-spectra/03Q-单电子系统的简并.md",
     "atomic-spectra/02-罗素–桑德斯耦合（LS耦合）.md",
