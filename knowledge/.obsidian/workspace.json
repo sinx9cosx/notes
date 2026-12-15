@@ -13,15 +13,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Molecular-Symmetry/06-振动分析.md",
+                "file": "atomic-spectra/03Q-单电子系统的简并.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "06-振动分析"
+              "title": "03Q-单电子系统的简并"
+            }
+          },
+          {
+            "id": "938e1676a6ab8827",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "atomic-spectra/00-原子电偶极跃迁选择定则.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "00-原子电偶极跃迁选择定则"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -158,7 +173,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Molecular-Symmetry/06-振动分析.md",
+                "file": "atomic-spectra/00-原子电偶极跃迁选择定则.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -173,7 +188,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Molecular-Symmetry/06-振动分析.md"
+                "file": "atomic-spectra/00-原子电偶极跃迁选择定则.md"
               },
               "icon": "lucide-info",
               "title": "笔记属性"
@@ -232,15 +247,17 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "09a55d47487b481d",
+  "active": "938e1676a6ab8827",
   "lastOpenFiles": [
-    "Molecular-Symmetry/07-消失积分判据.md",
-    "Molecular-Symmetry/08-红外和拉曼活性的判据.md",
-    "molecular-electronic-transitions/05-分子跃迁矩积分选择定则.md",
-    "molecular-electronic-transitions/06-振动耦合强度借用.md",
+    "atomic-spectra/03Q-单电子系统的简并.md",
     "atomic-spectra/02-罗素–桑德斯耦合（LS耦合）.md",
     "atomic-spectra/01-电子的角动量耦合.md",
-    "atomic-spectra/03Q-单电子系统的简并.md",
+    "atomic-spectra/00-原子电偶极跃迁选择定则.md",
+    "Molecular-Symmetry/08-红外和拉曼活性的判据.md",
+    "Molecular-Symmetry/07-消失积分判据.md",
+    "Molecular-Symmetry/06-振动分析.md",
+    "molecular-electronic-transitions/05-分子跃迁矩积分选择定则.md",
+    "molecular-electronic-transitions/06-振动耦合强度借用.md",
     "script/07-由组态推电子态的对称性.md",
     "physchem-2/9-溶液的基本性质/4.2-活度与活度因子.md",
     "physchem-2/12-化学平衡/12.1-化学平衡.md",
@@ -267,8 +284,6 @@
     "physchem-2/11-表面与胶体/11.1-界面与比表面积.md",
     "physchem-1/量子力学.md",
     "atomic-spectra",
-    "molecular-electronic-transitions/04-Fermi黄金规则.md",
-    "molecular-electronic-transitions/03-偶极强度与吸收系数的关系.md",
     "01-电子角动量耦合.md~RF7ad2b02.TMP",
     "script",
     "106-由组态推电子态的对称性.md~RF47c2197b.TMP",
