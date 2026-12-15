@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "molecular-electronic-transitions/05-跃迁矩积分选择定则.md",
+                "file": "atomic-spectra/02-罗素–桑德斯耦合（LS耦合）.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "05-跃迁矩积分选择定则"
+              "title": "02-罗素–桑德斯耦合（LS耦合）"
             }
           }
         ]
@@ -158,7 +158,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "molecular-electronic-transitions/05-跃迁矩积分选择定则.md",
+                "file": "atomic-spectra/02-罗素–桑德斯耦合（LS耦合）.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -173,7 +173,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "molecular-electronic-transitions/05-跃迁矩积分选择定则.md"
+                "file": "atomic-spectra/02-罗素–桑德斯耦合（LS耦合）.md"
               },
               "icon": "lucide-info",
               "title": "笔记属性"
@@ -214,7 +214,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -232,10 +232,10 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "70f0588fa4efa4e8",
+  "active": "4cc459232662c58e",
   "lastOpenFiles": [
-    "atomic-spectra/01-电子的角动量耦合.md",
     "molecular-electronic-transitions/05-跃迁矩积分选择定则.md",
+    "atomic-spectra/01-电子的角动量耦合.md",
     "atomic-spectra/03Q-单电子系统的简并.md",
     "atomic-spectra/02-罗素–桑德斯耦合（LS耦合）.md",
     "script/07-由组态推电子态的对称性.md",
