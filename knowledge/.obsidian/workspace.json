@@ -95,7 +95,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "0496c47be577e363",
@@ -233,7 +234,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 439.6666259765625
+    "width": 439.6666259765625,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -247,7 +249,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "26b9f7764f3750de",
+  "active": "938e1676a6ab8827",
   "lastOpenFiles": [
     "atomic-spectra/03Q-单电子系统的简并.md",
     "atomic-spectra/02-罗素–桑德斯耦合（LS耦合）.md",
