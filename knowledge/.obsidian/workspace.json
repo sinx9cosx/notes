@@ -234,8 +234,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 439.6666259765625,
-    "collapsed": true
+    "width": 439.6666259765625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -251,11 +250,11 @@
   },
   "active": "938e1676a6ab8827",
   "lastOpenFiles": [
-    "Molecular-Symmetry/04b-直积.md",
     "Molecular-Symmetry/07-消失积分判据.md",
     "atomic-spectra/00-原子电偶极跃迁选择定则.md",
-    "Molecular-Symmetry/06-振动分析.md",
     "atomic-spectra/03Q-单电子系统的简并.md",
+    "Molecular-Symmetry/04b-直积.md",
+    "Molecular-Symmetry/06-振动分析.md",
     "atomic-spectra/02-罗素–桑德斯耦合（LS耦合）.md",
     "atomic-spectra/01-电子的角动量耦合.md",
     "Molecular-Symmetry/08-红外和拉曼活性的判据.md",
