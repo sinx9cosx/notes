@@ -8,35 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "09a55d47487b481d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "atomic-spectra/03Q-单电子系统的简并.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "03Q-单电子系统的简并"
-            }
-          },
-          {
             "id": "938e1676a6ab8827",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "atomic-spectra/00-原子电偶极跃迁选择定则.md",
+                "file": "physchem-2/12-化学平衡/12.2-平衡常数的统计热力学解释.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00-原子电偶极跃迁选择定则"
+              "title": "12.2-平衡常数的统计热力学解释"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -95,8 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "0496c47be577e363",
@@ -174,7 +158,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "atomic-spectra/00-原子电偶极跃迁选择定则.md",
+                "file": "physchem-2/12-化学平衡/12.2-平衡常数的统计热力学解释.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -189,7 +173,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "atomic-spectra/00-原子电偶极跃迁选择定则.md"
+                "file": "molecular-simulation/vasp作业.md"
               },
               "icon": "lucide-info",
               "title": "笔记属性"
@@ -216,7 +200,7 @@
                   "openTabs": [
                     {
                       "tabId": "tab-1795438819248-vgjwzob",
-                      "conversationId": "conv-1797311430237-8m8lu4ty9"
+                      "conversationId": "conv-1798074723222-ufi9ontkl"
                     }
                   ],
                   "activeTabId": "tab-1795438819248-vgjwzob",
@@ -248,10 +232,30 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "938e1676a6ab8827",
+  "active": "26b9f7764f3750de",
   "lastOpenFiles": [
-    "Molecular-Symmetry/07-消失积分判据.md",
+    "physchem-2/12-化学平衡/12.1-化学平衡.md",
+    "physchem-2/12-化学平衡/12.2-平衡常数的统计热力学解释.md",
+    "physchem-2/12-化学平衡/12.3-化学平衡的移动.md",
+    "physchem-2/13-非平衡态热力学与输运过程/13.4-传质与黏度.md",
+    "physchem-2/13-非平衡态热力学与输运过程/13.3-传热.md",
+    "physchem-2/13-非平衡态热力学与输运过程/13.2-线性非平衡态热力学基本方程.md",
+    "physchem-2/13-非平衡态热力学与输运过程/13.1-非平衡态与局部平衡.md",
+    "physchem-2/13-非平衡态热力学与输运过程",
+    "molecular-simulation/vasp作业.md",
+    "molecular-simulation/image/vasp-k.png",
+    "molecular-simulation/image/vasp-ENCUT.png",
+    "molecular-simulation/image/k.png",
+    "molecular-simulation/image/ENCUT.png",
+    "molecular-simulation/image/vasp-ads4.png",
+    "molecular-simulation/image/vasp-ads3.png",
+    "molecular-simulation/image/vasp-ads2.png",
+    "molecular-simulation/image/vasp-ads1.png",
+    "molecular-simulation/image/vasp-k7.png",
+    "molecular-simulation/image/vasp-k5.png",
     "atomic-spectra/00-原子电偶极跃迁选择定则.md",
+    "molecular-simulation/结果汇总.md",
+    "Molecular-Symmetry/07-消失积分判据.md",
     "atomic-spectra/03Q-单电子系统的简并.md",
     "Molecular-Symmetry/04b-直积.md",
     "Molecular-Symmetry/06-振动分析.md",
@@ -262,40 +266,20 @@
     "molecular-electronic-transitions/06-振动耦合强度借用.md",
     "script/07-由组态推电子态的对称性.md",
     "physchem-2/9-溶液的基本性质/4.2-活度与活度因子.md",
-    "physchem-2/12-化学平衡/12.1-化学平衡.md",
     "physchem-2/9-溶液的基本性质/4.5-活度与混合广度性质.md",
     "physchem-2/9-溶液的基本性质/4.4-实际溶液的化学势.md",
     "physchem-2/10-溶液与多相混合物/10.8-固态两相图.md",
     "physchem-2/10-溶液与多相混合物/10.7-低共熔系统的液固相图.md",
     "physchem-2/11-表面与胶体/11.6-溶液表面吸附.md",
-    "physchem-2/image/12/12-极小值G.png",
     "physchem-2/image/12",
     "physchem-2/image/新建文件夹",
-    "physchem-2/11-表面与胶体/11.10-溶胶的稳定性.md",
     "physchem-2/12-化学平衡",
-    "physchem-2/image/11/11-溶胶势能.png",
-    "physchem-2/11-表面与胶体/11.9-胶体的电学性质和胶团结构.md",
-    "physchem-2/11-表面与胶体/11.8-分散系统.md",
-    "physchem-2/image/11/11-stern.png",
-    "physchem-2/image/11/11-溶胶制备.png",
-    "physchem-2/11-表面与胶体/11.7-表面活性剂.md",
-    "physchem-2/image/11/11-cmc.jpg",
-    "physchem-2/11-表面与胶体/11.5-固体表面吸附.md",
-    "physchem-2/11-表面与胶体/11.4-固液界面-杨氏方程.md",
-    "physchem-2/11-表面与胶体/11.3-弯曲表面现象.md",
-    "physchem-2/11-表面与胶体/11.1-界面与比表面积.md",
     "atomic-spectra",
     "01-电子角动量耦合.md~RF7ad2b02.TMP",
     "script",
     "106-由组态推电子态的对称性.md~RF47c2197b.TMP",
     "106-由组态推电子态的对称性.md~RF47c15800.TMP",
-    "physchem-2/image/11/11-gamma-c.jpg",
-    "physchem-2/image/11/11-铺展.jpg",
-    "physchem-2/image/11/11-浸湿.jpg",
-    "physchem-2/image/11/11-沾湿.jpg",
-    "physchem-2/image/11/11-接触角.jpg",
     "physchem-2/image/11",
-    "physchem-2/image/10",
     "sci-research/聚集诱导发光文献阅读/HPS的AIE机理解释.canvas",
     "学习工作流.canvas",
     "未命名 1.canvas",
