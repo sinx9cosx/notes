@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "physchem-2/9-溶液的基本性质/4.4-实际溶液的化学势.md",
+                "file": "physchem-2/12-化学平衡/12.2-化学反应分布因子.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "4.4-实际溶液的化学势"
+              "title": "12.2-化学反应分布因子"
             }
           }
         ]
@@ -158,7 +158,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "physchem-2/9-溶液的基本性质/4.4-实际溶液的化学势.md",
+                "file": "physchem-2/12-化学平衡/12.2-化学反应分布因子.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -234,6 +234,7 @@
   },
   "active": "938e1676a6ab8827",
   "lastOpenFiles": [
+    "physchem-2/9-溶液的基本性质/4.4-实际溶液的化学势.md",
     "physchem-2/12-化学平衡/12.2-化学反应分布因子.md",
     "physchem-2/12-化学平衡/12.2-平衡常数的统计热力学解释.md.tmp.13260.20e3a7441e97",
     "physchem-2/12-化学平衡/12.1-化学平衡.md",
@@ -268,7 +269,6 @@
     "script/07-由组态推电子态的对称性.md",
     "physchem-2/9-溶液的基本性质/4.2-活度与活度因子.md",
     "physchem-2/9-溶液的基本性质/4.5-活度与混合广度性质.md",
-    "physchem-2/9-溶液的基本性质/4.4-实际溶液的化学势.md",
     "physchem-2/10-溶液与多相混合物/10.8-固态两相图.md",
     "physchem-2/10-溶液与多相混合物/10.7-低共熔系统的液固相图.md",
     "physchem-2/image/12",
