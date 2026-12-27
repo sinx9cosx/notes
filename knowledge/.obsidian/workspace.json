@@ -214,7 +214,7 @@
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -234,7 +234,11 @@
   },
   "active": "938e1676a6ab8827",
   "lastOpenFiles": [
+    "molecular-simulation/分子动力学模拟演化计算.md",
+    "physchem-2/12-化学平衡/12.1-化学平衡.md",
+    "physchem-2/12-化学平衡/12.2-化学反应分布因子.md",
     "physchem-2/12-化学平衡/12.3-化学平衡的移动.md",
+    "molecular-simulation/分子模拟结课作业1-项目讲解.md",
     "molecular-simulation/image/ext_AA7_BB7_AB1_final.png",
     "molecular-simulation/image/ext_AA5_BB5_AB1_final.png",
     "molecular-simulation/image/ext_AA3_BB3_AB1_final.png",
@@ -244,11 +248,8 @@
     "molecular-simulation/image/ext_initial.png",
     "molecular-simulation/image/base_final.png",
     "molecular-simulation/image/base_initial.png",
-    "molecular-simulation/分子模拟结课作业1-项目讲解.md",
-    "physchem-2/12-化学平衡/12.2-化学反应分布因子.md",
     "physchem-2/9-溶液的基本性质/4.4-实际溶液的化学势.md",
     "physchem-2/12-化学平衡/12.2-平衡常数的统计热力学解释.md.tmp.13260.20e3a7441e97",
-    "physchem-2/12-化学平衡/12.1-化学平衡.md",
     "physchem-2/13-非平衡态热力学与输运过程/13.4-传质与黏度.md",
     "physchem-2/13-非平衡态热力学与输运过程/13.3-传热.md",
     "physchem-2/13-非平衡态热力学与输运过程/13.2-线性非平衡态热力学基本方程.md",
