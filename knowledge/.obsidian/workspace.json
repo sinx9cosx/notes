@@ -15,7 +15,10 @@
               "state": {
                 "file": "molecular-simulation/分子模拟结课作业1-项目讲解.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "分子模拟结课作业1-项目讲解"
