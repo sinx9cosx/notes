@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "molecular-simulation/过渡态计算.md",
+                "file": "sci-research/report/课设与实验报告填写.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "过渡态计算"
+              "title": "课设与实验报告填写"
             }
           }
         ],
@@ -179,7 +179,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "molecular-simulation/过渡态计算.md",
+                "file": "sci-research/report/课设与实验报告填写.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -255,8 +255,9 @@
   },
   "active": "58e2a80cdba1b6b7",
   "lastOpenFiles": [
-    "molecular-simulation/分子模拟结课作业1-项目讲解.md",
     "molecular-simulation/过渡态计算.md",
+    "sci-research/report/课设与实验报告填写.md",
+    "molecular-simulation/分子模拟结课作业1-项目讲解.md",
     "molecular-simulation/分子动力学模拟演化计算.md",
     "physchem-2/12-化学平衡/12.1-化学平衡.md",
     "physchem-2/12-化学平衡/12.2-化学反应分布因子.md",
@@ -292,7 +293,6 @@
     "molecular-electronic-transitions/06-振动耦合强度借用.md",
     "script/07-由组态推电子态的对称性.md",
     "physchem-2/9-溶液的基本性质/4.2-活度与活度因子.md",
-    "physchem-2/9-溶液的基本性质/4.5-活度与混合广度性质.md",
     "physchem-2/image/12",
     "physchem-2/image/新建文件夹",
     "physchem-2/12-化学平衡",
